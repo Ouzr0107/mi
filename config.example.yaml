@@ -3,6 +3,7 @@
 
 enable: true
 
+
 accounts:
   []
 # 账号凭据（cookie、stoken、云游戏 tokens 等）存储在 data/credentials.yaml 中
